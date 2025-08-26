@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Jacob.</a>
+
+        <nav class="navbar">
+            <a href="#" class="active">Início</a>
+            <a href="#">Filmes</a>
+            <a href="#">Anime/Mangá</a>
+            <a href="#">Desenhos</a>
+            <a href="#">Curiosidades</a>
+            <a href="#">Blog diário</a>
+        </nav>
+    </header>
+
+    <section class="home">
+        <div class="home-content">
+            <h1>Olá, seja bem vindo!</h1>
+            <h3>Entre e descubra</h3>
+            <p>Ficar a vontade para explorar e descobrir coisas novas</p>
+            <div class="btn-box">
+                <a href="#">Hire me</a>
+                <a href="#">Let's talk</a>
+            </div>
+        </div>
+
+        <div class="home-sci">
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+            <a href="#"><i class='bx bxl-whatsapp'></i></a>
+            <a href="#"><i class='bx bxl-gmail'></i></a>
+        </div>
+        <span class="home-imghover"></span>
+    </section>
+</body>
+
+</html>
