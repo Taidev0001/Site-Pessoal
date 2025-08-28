@@ -17,10 +17,10 @@
 
         <nav class="navbar">
             <a href="#" class="active">Início</a>
-            <a href="#">Filmes</a>
-            <a href="#">Anime/Mangá</a>
-            <a href="#">Desenhos</a>
-            <a href="#">Curiosidades</a>
+            <a href="filmes.html" target="_self">Filmes</a>
+            <a href="Mangá.html">Anime/Mangá</a>
+            <a href="Galeria.html">Galeria</a>
+            <a href="#">Viagens da mente</a>
             <a href="#">Blog diário</a>
         </nav>
     </header>
@@ -28,17 +28,17 @@
     <section class="home">
         <div class="home-content">
             <h1>Olá, seja bem vindo!</h1>
-            <h3>Entre e descubra</h3>
-            <p>Ficar a vontade para explorar e descobrir coisas novas</p>
+            <h3>Voce tem dois jeitos de começar</h3>
+            <p>Ou mergulha no conteudo, ou me conhece antes</p>
             <div class="btn-box">
-                <a href="#">Hire me</a>
-                <a href="#">Let's talk</a>
+                <a href="#">Ver conteúdo</a>
+                <a href="#">Conhecer</a>
             </div>
         </div>
 
         <div class="home-sci">
-            <a href="#"><i class='bx bxl-twitter'></i></a>
-            <a href="#"><i class='bx bxl-whatsapp'></i></a>
+            <a href="https://x.com/tsuyama_kei" target="_blank"><i class='bx bxl-twitter'></i></a>
+            <a href="https://web.whatsapp.com/" target="_blank"><i class='bx bxl-whatsapp'></i></a>
             <a href="#"><i class='bx bxl-gmail'></i></a>
         </div>
         <span class="home-imghover"></span>
